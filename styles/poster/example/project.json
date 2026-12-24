@@ -1,0 +1,31 @@
+{
+ "style": "poster",
+ "fps": 30,
+ "seconds": 5.6,
+ "voice": "Charon",
+ "mood": "a cool, dry narrator of a heist film, a sly half smile in the voice, quick and crisp, no pauses between sentences",
+ "pace": 222,
+ "cuts": [
+  1.8667
+ ],
+ "captions": {
+  "y": 0.825,
+  "colour": "#FFC21A",
+  "letters": [
+   [
+    "art/letters.webp",
+    "ABCDEFGHI JKLMNOPQR STUVWXYZ"
+   ]
+  ],
+  "hide": [],
+  "lines": [
+   "How to steal",
+   "the Mona Lisa.",
+   "Step one:",
+   "own a white coat.",
+   "Step two:",
+   "take her",
+   "off the wall."
+  ]
+ }
+}

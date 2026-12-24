@@ -1,0 +1,10 @@
+{
+ "music": [{"from": 0, "to": 3.9, "tune": "sneaky", "db": -27}],
+ "beds": [{"from": 0, "to": 3.86, "sound": "hens", "db": -36}],
+ "cues": [
+  {"at": 0.86, "sound": "pop", "db": -20},
+  {"at": 1.30, "sound": "whoosh", "db": -19},
+  {"at": 3.88, "sound": "slap", "db": -11},
+  {"at": 4.62, "sound": "cluck", "db": -13}
+ ]
+}

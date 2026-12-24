@@ -1,0 +1,13 @@
+{
+ "music": [{"from": 0, "to": 4.68, "tune": "bouncy", "db": -27}, {"from": 4.68, "to": 6.4, "tune": "chase", "db": -25}],
+ "beds": [{"from": 0, "to": 6.4, "sound": "lava", "db": -30}],
+ "cues": [
+  {"at": 1.46, "sound": "bonk", "db": -18},
+  {"at": 2.26, "sound": "splash", "db": -15},
+  {"at": 2.92, "sound": "land", "db": -14, "take": 1},
+  {"at": 3.36, "sound": "land", "db": -14, "take": 2},
+  {"at": 4.30, "sound": "land", "db": -12, "take": 3},
+  {"at": 4.71, "sound": "crash", "db": -14},
+  {"at": 5.55, "sound": "boing", "db": -15}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "style": "history",
+ "fps": 30,
+ "seconds": 6.5,
+ "voice": "Charon",
+ "mood": "a dry, deadpan narrator of a funny history film, quick and crisp, a hidden smile in the voice, no pauses between sentences",
+ "pace": 224,
+ "captions": false,
+ "cuts": [
+  3.65,
+  4.76
+ ]
+}

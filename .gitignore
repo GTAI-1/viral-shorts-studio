@@ -1,0 +1,8 @@
+.tools/
+videos/
+studies/
+my-channel.md
+out/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,5 @@
+# One line per sentence. The narrator is "voice" in project.json. For somebody else, start the line with their voice:  bf_emma: Dinner!
+This kid has one job.
+Don't touch the lava.
+Three jumps. Easy.
+Until the last brick starts to sink.

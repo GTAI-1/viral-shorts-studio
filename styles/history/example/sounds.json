@@ -1,0 +1,101 @@
+{
+ "music": [
+  {
+   "from": 0,
+   "to": 3.04,
+   "tune": "royal",
+   "db": -26
+  },
+  {
+   "from": 3.65,
+   "to": 5.3,
+   "tune": "chase",
+   "db": -25
+  }
+ ],
+ "cues": [
+  {
+   "at": 0.25,
+   "sound": "land",
+   "db": -15,
+   "take": 1
+  },
+  {
+   "at": 0.52,
+   "sound": "land",
+   "db": -15,
+   "take": 2
+  },
+  {
+   "at": 0.73,
+   "sound": "land",
+   "db": -14,
+   "take": 3
+  },
+  {
+   "at": 3.04,
+   "sound": "slam",
+   "db": -12,
+   "take": 2
+  },
+  {
+   "at": 3.07,
+   "sound": "rattle",
+   "db": -22,
+   "take": 1
+  },
+  {
+   "at": 3.88,
+   "sound": "thud",
+   "db": -9,
+   "take": 4,
+   "pitch": 0.8
+  },
+  {
+   "at": 4.23,
+   "sound": "cannon",
+   "db": -8,
+   "take": 2
+  },
+  {
+   "at": 5.1,
+   "sound": "whoosh",
+   "db": -17,
+   "take": 1
+  },
+  {
+   "at": 5.3,
+   "sound": "splat",
+   "db": -9,
+   "take": 2
+  },
+  {
+   "at": 5.3,
+   "sound": "clank",
+   "db": -11,
+   "take": 2,
+   "pitch": 0.5
+  },
+  {
+   "at": 5.64,
+   "sound": "pop",
+   "db": -18,
+   "take": 2,
+   "pitch": 1.2
+  },
+  {
+   "at": 5.87,
+   "sound": "tick",
+   "db": -23,
+   "take": 9,
+   "pitch": 0.7
+  },
+  {
+   "at": 6.04,
+   "sound": "tick",
+   "db": -23,
+   "take": 10,
+   "pitch": 0.7
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "music": [
+  {
+   "from": 0,
+   "to": 5.6,
+   "tune": "heist",
+   "db": -25
+  }
+ ],
+ "cues": [
+  {
+   "at": 0.0,
+   "sound": "brass",
+   "db": -15,
+   "take": 1
+  },
+  {
+   "at": 1.0,
+   "sound": "slap",
+   "db": -11,
+   "take": 1
+  },
+  {
+   "at": 1.45,
+   "sound": "paper",
+   "db": -11,
+   "take": 5
+  },
+  {
+   "at": 2.08,
+   "sound": "thud",
+   "db": -11,
+   "take": 1
+  },
+  {
+   "at": 2.34,
+   "sound": "pop_deep",
+   "db": -17,
+   "take": 1
+  },
+  {
+   "at": 3.06,
+   "sound": "paper",
+   "db": -11,
+   "take": 1
+  },
+  {
+   "at": 3.76,
+   "sound": "land",
+   "db": -13,
+   "take": 1
+  },
+  {
+   "at": 3.88,
+   "sound": "thud",
+   "db": -13,
+   "take": 2
+  },
+  {
+   "at": 3.98,
+   "sound": "footstep",
+   "db": -19,
+   "take": 1
+  },
+  {
+   "at": 4.14,
+   "sound": "footstep",
+   "db": -19,
+   "take": 2
+  },
+  {
+   "at": 4.64,
+   "sound": "pop_deep",
+   "db": -13,
+   "take": 2
+  },
+  {
+   "at": 4.78,
+   "sound": "land",
+   "db": -15,
+   "take": 3
+  },
+  {
+   "at": 5.16,
+   "sound": "footstep",
+   "db": -20,
+   "take": 3
+  },
+  {
+   "at": 5.33,
+   "sound": "footstep",
+   "db": -20,
+   "take": 4
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# One line per sentence. Start a line with a voice name to change speaker, e.g.  bf_emma 1.1: Dinner!
+af_heart 1.15: This thief steals everything yellow.
+af_heart 1.15: The crown.
+af_heart 1.15: The bun.
+af_heart 1.15: Even the sun.
+af_heart 1.15: So we drew him a new home.

@@ -1,0 +1,19 @@
+{
+ "music": [{"from": 0, "to": 3.56, "tune": "sneaky", "db": -27}],
+ "cues": [
+  {"at": 0.02, "sound": "squirt", "db": -21},
+  {"at": 0.62, "sound": "pop", "db": -18},
+  {"at": 1.06, "sound": "slap", "db": -17},
+  {"at": 1.38, "sound": "whoosh", "db": -18},
+  {"at": 1.84, "sound": "paper", "db": -20},
+  {"at": 2.07, "sound": "ding", "db": -20},
+  {"at": 2.61, "sound": "pop", "db": -18, "pitch": 1.2},
+  {"at": 2.84, "sound": "chomp", "db": -20},
+  {"at": 3.57, "sound": "click", "db": -12},
+  {"at": 3.94, "sound": "squirt", "db": -20, "pitch": 0.9},
+  {"at": 4.79, "sound": "clank", "db": -13},
+  {"at": 5.07, "sound": "boing", "db": -17},
+  {"at": 5.4, "sound": "pop", "db": -20, "pitch": 1.4},
+  {"at": 5.74, "sound": "pop", "db": -19, "pitch": 1.6}
+ ]
+}

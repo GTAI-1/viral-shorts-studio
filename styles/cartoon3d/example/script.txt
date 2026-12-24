@@ -1,0 +1,3 @@
+# One line per sentence. The narrator is "voice" in project.json. For somebody else, start the line with their voice:  bf_emma: Dinner!
+In nineteen fifty-six, a man made a bet in a New York bar.
+So he stole a plane, and landed it on the street outside.

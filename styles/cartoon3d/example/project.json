@@ -1,0 +1,10 @@
+{
+ "style": "cartoon3d",
+ "fps": 30,
+ "seconds": 8.0,
+ "scene_from": 4.0,
+ "voice": "am_michael",
+ "speed": 1.15,
+ "cuts": [],
+ "captions": {"y": 0.80, "colour": "#FFC828"}
+}

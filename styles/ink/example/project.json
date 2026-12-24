@@ -1,0 +1,9 @@
+{
+ "style": "ink",
+ "fps": 30,
+ "seconds": 5.4,
+ "voice": "bm_fable",
+ "speed": 1.15,
+ "cuts": [],
+ "captions": {"y": 0.80, "colour": "#FFC828", "moves": [[3.85, 5.4, 0.075]]}
+}

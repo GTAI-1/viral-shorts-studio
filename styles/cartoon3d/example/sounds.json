@@ -1,0 +1,11 @@
+{
+ "music": [{"from": 0, "to": 7.3, "tune": "chase", "db": -28}],
+ "beds": [{"from": 0, "to": 7.4, "sound": "propeller", "db": -27}],
+ "cues": [
+  {"at": 1.40, "sound": "whoosh_big", "db": -17},
+  {"at": 4.90, "sound": "screech", "db": -18},
+  {"at": 4.92, "sound": "land", "db": -13},
+  {"at": 5.30, "sound": "thud", "db": -14},
+  {"at": 7.20, "sound": "clank", "db": -12}
+ ]
+}
