@@ -69,12 +69,13 @@ Read `docs/PLAYBOOK.md` before you write a script or a scene. Then read the look
 
 ## The order that works
 
-1. Agree on the story and the look. Write the script. Get a yes.
+1. Agree on the story and the look. Write the whole script, show every spoken line and what we see, and wait for a yes. A yes to the idea is not a
+   yes to the script: nothing is recorded, painted or built before it.
 2. `voice`. Set `seconds` in `project.json`. Read `words.json`: every action lands on its word. Its times are a little loose: if a hit comes too early or
    too late in the draft, correct that one word there, not the scene.
 3. List the shots: what happens, on which word, where the camera is. One action per line of the voice.
 4. Write `scene.py`. Run `audit` and fix what it finds.
-5. `still` for every shot, and **look at the pictures**. Fix faces, hands, cropping, captions on faces.
+5. `still` for every shot, and **look at the pictures**, enlarged: *Up close* in `PLAYBOOK.md` is the list. Fix faces, hands, feet, cropping, captions on faces.
 6. Write `sounds.json`. `draft`, look at `out/sheet.jpg`, fix, show the person the moving draft.
 7. After their yes: `render`, then look at the sheet of the final file too. Say how long it will take before you start.
 
@@ -86,6 +87,6 @@ Say what you checked and what you could not. You cannot hear the video: ask the 
 - Asked for a new art style, a mix of channels, or handed a channel? Follow `docs/MAKE-YOUR-LOOK.md`.
 - Never publish, upload or spend money without a clear yes.
 - Don't copy anybody's characters, logos, music or script. Study what makes a video work, then make your own.
-- True stories: check every fact against two sources and give the links.
+- True stories: check every fact against two sources and give the links. Say what you made up around them, and don't name real people in made-up scenes.
 - Don't edit `vss/` or a look's `lib/` for one video. Copy what you need into the video's own folder.
 - Never delete a person's files. A new look goes in its own folder: `docs/ADD-A-STYLE.md`.

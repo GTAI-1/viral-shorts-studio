@@ -495,14 +495,14 @@ class Renderer:
 
         # Opt-in translucent Fresnel glass / X-ray pass (preserves DoF depth in color.a!)
         if self.glass_index_count > 0:
-            ctx.enable(gl.BLEND)
+            self.ctx.enable(gl.BLEND)
             self.scene_fbo.depth_mask = False
-            ctx.blend_func = (gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE)
+            self.ctx.blend_func = (gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ZERO, gl.ONE)
             _set_uniforms(self.model_prog, u_glass_pass=1.0)
             self.glass_vao[0].render(vertices=self.glass_index_count)
             _set_uniforms(self.model_prog, u_glass_pass=0.0)
             self.scene_fbo.depth_mask = True
-            ctx.disable(gl.BLEND)
+            self.ctx.disable(gl.BLEND)
         raw = self.scene_fbo.read(components=3, alignment=1)
         arr = np.frombuffer(raw, dtype=np.uint8).reshape(self.scene_fbo.height, self.scene_fbo.width, 3)
         return cv.resize(arr, (self.w, self.h), interpolation=cv.INTER_NEAREST)[::-1].copy()

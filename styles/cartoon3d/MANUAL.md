@@ -52,4 +52,5 @@ Lights: dawn, noon, dusk, alpine, bay_sun, vivid_day, golden_bay, manhattan_day,
 Keep the target close to the person, because the blur follows it.
 
 ## What `audit` looks for
-Feet that slide and cameras that jerk. Hidden faces and people walking through walls are up to your eyes: use `still`.
+Feet that slide and cameras that jerk. Everything else is up to your eyes: hidden faces, people walking through walls, hands that don't hold what they
+hold, things that go through a head or a hat. Take a full-size `still` of every shot and go through *Up close* in `docs/PLAYBOOK.md`.

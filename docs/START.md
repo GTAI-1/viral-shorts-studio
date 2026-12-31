@@ -50,6 +50,7 @@ Only recommend `ink`, `poster` or `history` if you can make pictures yourself or
 ## 2. Two more questions, one message
 Only what you don't know yet:
 1. **What should the first story be about?** No idea yet? Offer three, one sentence each, in different directions, that fit the style they picked.
+   Test them against *Story* in `PLAYBOOK.md` first.
 2. **Who tells it?** A man or a woman, calm or excited. "You choose" means you choose.
 
 Write down what you know so far in `my-channel.md` now, not at the end: if the chat breaks off, nothing is lost.
@@ -73,7 +74,7 @@ the voice, what they liked, what they didn't, and the finished videos. Update it
 
 ## 5. One next step
 Offer exactly one, the one that fits:
-- they liked it: the same world in 40 to 60 seconds
+- they liked it: the same world in 40 to 60 seconds. Now the story has to travel (*Story* in `PLAYBOOK.md`), and they read the whole script first
 - they made a new style and liked it: save the style as a look, so every video starts from it (`MAKE-YOUR-LOOK.md`, step 3)
 - they took a ready look and want to stand out: a style of their own, 2 or 3 above
 - they wanted more acting in the voice: Google's voices. Run `key`: it opens a small window where they paste it. Never ask for the key in the chat
