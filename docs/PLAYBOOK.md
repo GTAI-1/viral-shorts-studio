@@ -62,6 +62,10 @@ These look cheap at once, and viewers see them before you do. Enlarge every pers
 - Look at every cut as a pair: the last picture before it next to the first after it. Nothing may vanish from a hand. Almost the same view twice looks like a mistake, so either carry on without a jump or come clearly closer.
 - Keep the face in the upper half and out of the caption's way. Keep the lens at least a step away from everything.
 - Whoever is pulled up, thrown or hung: move with the head, not with the hips, or the face leaves the picture.
+- In a 3D world, fly more than you cut. The best move: pull straight back until the whole place is in the picture, hold about 0.3 seconds, dive in on the next face. Do not slide along the wall between two people.
+- Flying is not spinning. Move forward or straight back towards the next thing. Every beat stays clear for at least half a second, a punchline a little longer.
+- Fast flights stay sharp. Use a short exposure (a tenth of a picture's time), and freeze a picture in the middle of a flight: you should still see what is there.
+- Whites keep their shading. Paper, sand and tiles that fill the picture burn out first, so darken those, not the whole film.
 
 ## Picture
 - People watch on a phone. If you have to look for it, it is too small.
