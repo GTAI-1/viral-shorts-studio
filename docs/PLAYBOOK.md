@@ -62,12 +62,14 @@ These look cheap at once, and viewers see them before you do. Enlarge every pers
 - Look at every cut as a pair: the last picture before it next to the first after it. Nothing may vanish from a hand. Almost the same view twice looks like a mistake, so either carry on without a jump or come clearly closer.
 - Keep the face in the upper half and out of the caption's way. Keep the lens at least a step away from everything.
 - Whoever is pulled up, thrown or hung: move with the head, not with the hips, or the face leaves the picture.
-- In a 3D world, fly more than you cut. The best move: pull straight back until the whole place is in the picture, hold about 0.3 seconds, dive in on the next face. Do not slide along the wall between two people.
-- Flying is not spinning. Move forward or straight back towards the next thing. Every beat stays clear for at least half a second, a punchline a little longer.
-- Fast flights stay sharp. Use a short exposure (a tenth of a picture's time), and freeze a picture in the middle of a flight: you should still see what is there.
+- In a 3D world, glide more than you cut, and never race. Most of the time the picture moves slowly, less than a third of its width in a second; more than a dozen quick moves in a minute make people dizzy.
+- Put everything a line needs into one picture and push in slowly. Let people walk, ride or fall into the picture instead of flying the camera to them. One flight for one change of place.
+- When the camera does fly, it moves forward or straight back towards the next thing. Every beat stays clear for at least half a second, a punchline a little longer.
+- Flights stay sharp. Use a short exposure (a tenth of a picture's time), and freeze a picture in the middle of a flight: you should still see what is there.
 - Whites keep their shading. Paper, sand and tiles that fill the picture burn out first, so darken those, not the whole film.
 
 ## Picture
+- Everything in the picture is a finished model: rounded, with its parts, made of something you can name. One car made of boxes, even far away or in the last second, makes the whole film look cheap. Look at every object alone and enlarged before it goes into a scene.
 - People watch on a phone. If you have to look for it, it is too small.
 - Three layers: something close, the actor, something far. That is what makes a flat drawing feel deep.
 - Skin and clothes in colours the background doesn't have.
