@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Blocky animals with the same printed faces as the people. Both kinds work with `audit` and have .hide() like a Person.
 
     cat = Animal("cat")                                        # also "dog", "bear", "bunny", "mouse", "pig", "fox"

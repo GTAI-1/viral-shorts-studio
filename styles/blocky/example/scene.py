@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """One Job: a kid, three jumps, one bad brick. One shot, about six seconds.
 
 What to learn from it: one action per line of the voice, a face that changes on the word, and a camera that is always

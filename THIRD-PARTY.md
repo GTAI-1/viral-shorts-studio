@@ -2,6 +2,7 @@
 
 **In this folder**
 - Montserrat Black, the caption font. SIL Open Font License 1.1, see `assets/fonts/OFL.txt`.
+- The text of the Sustainable Use License in `LICENSE`, written by [n8n](https://docs.n8n.io/sustainable-use-license/).
 
 **Downloaded by the installer, each under its own licence**
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 'Blocky people and sets in Blender. Everything is a function of the voice second T; there are no keyframes.\n1 unit = 1 stud. A person is 5.2 tall, faces -Y at yaw 0, their right hand is at -X. Z up.'
 import bpy, math, os, sys, random, time
 import numpy as np

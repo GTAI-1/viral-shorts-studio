@@ -135,8 +135,15 @@ Blocky is slow because Blender follows light as it bounces around the room, for 
 
 ## License
 
-Copyright © 2026 viral-shorts-studio. All rights reserved.
+Viral Shorts Studio is free to use, also for your business. You may not sell it.
 
-This source code is provided for viewing and educational purposes only. No permission is granted to copy, modify, redistribute, sublicense, or publish derivative works based on this repository—in whole or in part—without prior written permission from the author.
+**Allowed:** Make as many Shorts as you like. They are yours: post them, earn money with them, make them for clients.
+Change the studio for yourself, or share it for free with this license.
 
-*Note: While GitHub’s Terms of Service allow public repositories to be viewed and forked on the platform, forking does not grant you a license to reuse, rebrand, or distribute this code as your own.*
+**Not allowed:** Selling the studio or a changed version of it. Putting it into a paid app, course, membership or service.
+Removing this license or presenting the studio as your own work.
+
+The full terms are in [LICENSE](LICENSE). The code of the blocky 3D look is under the [GPL](styles/blocky/LICENSE). Parts
+made by others keep their own licenses, see [THIRD-PARTY.md](THIRD-PARTY.md).
+
+Copyright © 2026 GTAI-1

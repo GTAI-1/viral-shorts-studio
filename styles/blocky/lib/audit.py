@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Checks a blocky scene in Blender without drawing it. Finds the five things that ruin a render: a jump inside one shutter
 (a see-through ghost), a hidden face, something pressed against the lens, a body through a thing, and a foot that slides."""
 import bpy

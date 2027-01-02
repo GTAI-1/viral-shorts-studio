@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """A test picture for one idea: a hero, a place, a light. Change everything until nobody could name the channel it came from.
 1 unit is one brick stud, z is up, a person is 5.2 high. Second 1.0 is the one people see."""
 from animals import *

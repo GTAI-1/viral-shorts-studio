@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Runs inside Blender: draws the pictures the studio asks for, or checks the scene without drawing (--audit)."""
 import importlib.util
 import json
